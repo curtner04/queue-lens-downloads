@@ -1,8 +1,8 @@
 {
     "Schema":  1,
     "App":  "QL",
-    "Version":  "1.11.76",
-    "DownloadUrl":  "https://github.com/curtner04/queue-lens-downloads/releases/download/queue-lens-1.11.76-925a077a4a64a3f2/QL-Setup.exe",
-    "SHA256":  "925a077a4a64a3f2c31edd4a6491cd0bc0d06ce5fefe560dc00ffab37334b8fd",
-    "Bytes":  35508799
+    "Version":  "1.11.77",
+    "DownloadUrl":  "https://github.com/curtner04/queue-lens-downloads/releases/download/queue-lens-1.11.77-999caadb0805aa17/QL-Setup.exe",
+    "SHA256":  "999caadb0805aa171e6114193c2da0b3a8adf757fa1086e43477f7b1f17c7322",
+    "Bytes":  35509196
 }
